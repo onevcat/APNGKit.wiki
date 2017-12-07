@@ -1,1 +1,0 @@
-Run the SetupEnvironment.sh script at the root before opening the project.
